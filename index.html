@@ -200,6 +200,23 @@ body {
 .indice a:hover {
   text-decoration: underline;
 }
+
+  /* TASTO PER CHIUDERE LA TENDINA */
+.tasto-chiudi {
+  font-family: 'Pirata One', cursive;
+  font-size: 22px;
+  color: #f5e6c8;
+  background: #8b5a2b;
+  border: 2px solid #5a3a1a;
+  border-radius: 6px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+/* TASTO CHIUDI AL PASSAGGIO DEL MOUSE */
+.tasto-chiudi:hover {
+  background: #b30000;
+}
 </style>
 </head>
 
@@ -213,9 +230,13 @@ body {
     <div class="titolo-piccolo">Gentiluomo di ventura, mercante e debitore di nessuno... per ora.</div>
   </div>
 
-  <!-- Tendina Bg Jorge Sjohundur -->
-  <div class="titolo-piccolo">La Storia di Jorge Sjohundur.</div>
+ <!-- Tendina Bg Jorge Sjohundur -->
+<div class="titolo-piccolo" id="inizio-storia">La Storia di Jorge Sjohundur.</div>
 
+<details>
+  <summary class="tasto-solo-immagine">
+    <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3kzMDl1djg0bHRlNHB2cmcxbXoxc2w5cjhzMXNhazBpcWF0Z3ZhdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RIkutQp3GKgN4q8hFK/giphy.gif" alt="ApriBg">
+  </summary>
   <details>
     <summary class="tasto-solo-immagine">
       <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3kzMDl1djg0bHRlNHB2cmcxbXoxc2w5cjhzMXNhazBpcWF0Z3ZhdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RIkutQp3GKgN4q8hFK/giphy.gif" alt="ApriBg">
@@ -290,6 +311,11 @@ body {
       <p>Ed eccomi qui.</p>
       <p>Con più cicatrici che ricordi, ma ancora abbastanza rum in corpo per raccontare la mia storia.</p>
       <p>Perché il tempo vola quando si beve rum.</p>
+      <p style="text-align: center;">
+        <button class="tasto-chiudi" onclick="this.closest('details').removeAttribute('open'); document.getElementById('inizio-storia').scrollIntoView({behavior: 'smooth'});">
+          Chiudi la storia
+        </button>
+      </p>
     </section>
 
   </details>
