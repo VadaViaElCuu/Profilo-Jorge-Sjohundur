@@ -3,13 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profilo Jorege Sjohundur</title>
+<title>Profilo Jorge Sjohundur</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
 
 <style>
+/* SCORRIMENTO DOLCE PER L'INDICE */
+html {
+  scroll-behavior: smooth;
+}
+
+/* SFONDO IN LEGNO */
 body {
   margin: 0;
   padding: 20px;
@@ -39,6 +45,7 @@ body {
   background-attachment: fixed;
 }
 
+/* PERGAMENA */
 .sezione {
   max-width: 800px;
   margin: 30px auto;
@@ -50,8 +57,10 @@ body {
   outline-offset: 7px;
   box-shadow: 0 0 0 12px #17100a, 0 0 30px rgba(0,0,0,0.8);
   border-radius: 6px;
+  scroll-margin-top: 20px;
 }
 
+/* TITOLO DI SEZIONE */
 .sezione h2 {
   font-family: 'Pirata One', cursive;
   font-size: 38px;
@@ -62,9 +71,9 @@ body {
   padding-bottom: 12px;
   border-bottom: 2px solid #8b5a2b;
   color: #3a1a05;
-  text-transform: none;
 }
 
+/* IMMAGINI NELLA PERGAMENA */
 .sezione img {
   width: 100%;
   max-width: 520px;
@@ -74,22 +83,32 @@ body {
   border-radius: 4px;
 }
 
+/* TESTO NELLA PERGAMENA */
 .sezione p {
   font-size: 19px;
   letter-spacing: 0.2px;
 }
 
-  .titolo-grande {
+/* RIQUADRO DEL TITOLO PRINCIPALE */
+.titolo-box {
+  text-align: center;
+  margin: 0 0 15px 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #8b5a2b;
+}
+
+/* TITOLO GRANDE */
+.titolo-grande {
   font-family: 'Pirata One', cursive;
   font-size: 84px;
   font-weight: 900;
   line-height: 0.95;
   display: block;
-  text-transform: none;
   letter-spacing: 0;
   color: #3a1a05;
 }
 
+/* TITOLO PICCOLO */
 .titolo-piccolo {
   font-family: 'Pirata One', cursive;
   font-size: 24px;
@@ -97,72 +116,96 @@ body {
   line-height: 1.2;
   display: block;
   margin-top: 6px;
-  text-transform: none;
   letter-spacing: 1px;
   color: #3a1a05;
+  text-align: center;
 }
 
-/* Bg Jorge */
-  .storia p {
+/* SCRITTA SOPRA LA TENDINA */
+.titolo-mercanzia {
+  text-align: center;
+  font-style: italic;
+  font-size: 19px;
+  margin: 0 0 10px 0;
+}
+
+/* PULSANTE CON LA SOLA IMMAGINE */
+.tasto-solo-immagine {
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+  display: block;
+}
+
+/* TOGLIE LA FRECCETTINA DELLA TENDINA */
+.tasto-solo-immagine::-webkit-details-marker {
+  display: none;
+}
+
+/* IMMAGINE CLICCABILE */
+.tasto-solo-immagine img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #5a3a1a;
+  border-radius: 4px;
+}
+
+/* PARAGRAFI DELLA STORIA */
+.storia p {
   margin-bottom: 1em;
   line-height: 1.6;
 }
 
+/* BATTUTE PARLATE */
 .storia .dialogo {
   font-style: italic;
   margin-left: 1.5em;
 }
 
-  /* Tendine */
-.sotto-tendina summary {
+/* TITOLI DEI CAPITOLI */
+.storia h3 {
+  font-family: 'Pirata One', cursive;
+  font-size: 28px;
+  font-weight: normal;
+  color: #5a3218;
+  margin: 30px 0 10px 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #b08b5b;
+  scroll-margin-top: 20px;
+}
+
+/* INDICE DEI CAPITOLI */
+.indice {
   list-style: none;
-  cursor: pointer;
+  padding: 0;
+  margin: 15px 0;
   text-align: center;
 }
 
-.sotto-tendina summary::-webkit-details-marker {
-  display: none;
+/* SINGOLA VOCE DELL'INDICE */
+.indice li {
+  margin: 8px 0;
 }
 
-.bg-Jorge {
-  font-size: 19px;
-  line-height: 1.8;
-  padding: 0 20px 10px 35px;
+/* LINK DELL'INDICE */
+.indice a {
+  color: #b30000;
+  text-decoration: none;
+  font-size: 21px;
 }
 
-/* --- nuovo, da aggiungere sotto --- */
-
-.sezione {
-  display: flex;
-  flex-direction: column;
+/* LINK DELL'INDICE AL PASSAGGIO DEL MOUSE */
+.indice a:hover {
+  text-decoration: underline;
 }
-
-.sotto-tendina {
-  display: contents;
-}
-
-.sotto-tendina summary {
-  order: 1;
-}
-
-.titolo-storia {
-  order: 2;
-  text-align: center;
-  margin: 6px 0;
-}
-
-.contenuto {
-  order: 3;
-}
-
-  
-
-  </style>
+</style>
 </head>
 
+<body>
 
-  <!-- BG Jorge Sjohundur -->
-
+<!-- BG Jorge Sjohundur -->
 <div class="sezione">
 
   <div class="titolo-box">
@@ -170,128 +213,88 @@ body {
     <div class="titolo-piccolo">Gentiluomo di ventura, mercante e debitore di nessuno... per ora.</div>
   </div>
 
-<!-- Tendina Bg Jorge Sjohundur -->  
+  <!-- Tendina Bg Jorge Sjohundur -->
+  <p class="titolo-mercanzia">La Storia di Jorge Sjohundur.</p>
 
-      <div class="titolo-piccolo">La Storia di Jorge Sjohundur.</div>
-  <details class="sotto-tendina">
-    <summary>
+  <details>
+    <summary class="tasto-solo-immagine">
       <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3kzMDl1djg0bHRlNHB2cmcxbXoxc2w5cjhzMXNhazBpcWF0Z3ZhdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RIkutQp3GKgN4q8hFK/giphy.gif" alt="ApriBg">
     </summary>
 
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXQ1czZxMzZ5enJsNjF4YnYxNDVmN3JhNTEwZmZnN3hmZnh4MGhleSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/J548G7kPUjRgkZ1bnp/giphy.gif" alt="Jorge Bg">
+    <!-- Indice dei capitoli -->
+    <ul class="indice">
+      <li><a href="#capitolo-thalas">I. Il Thalas e la pirateria</a></li>
+      <li><a href="#capitolo-naldelin">II. Il traditore di Dirhae</a></li>
+    </ul>
 
- <section class="storia">
-  <p>Non c'era futuro nel Thalas per il figlio di un pover'uomo come me. Così lasciai la mia casa e partii in cerca di fortuna sul mare. Mi imbarcai su una nave mercantile diretta nel Brehorn e, dopo sei settimane di navigazione, incrociammo i venti della pirateria.</p>
+    <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXQ1czZxMzZ5enJsNjF4YnYxNDVmN3JhNTEwZmZnN3hmZnh4MGhleSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/J548G7kPUjRgkZ1bnp/giphy.gif" alt="Jorge Bg">
 
-  <p>All'orizzonte comparvero delle vele e cercammo di fuggire. Ma quando vedemmo quella bandiera nera capimmo che la fuga era finita. I pirati salirono a bordo e passarono tra noi, uno dopo l'altro.</p>
+    <section class="storia">
+      <h3 id="capitolo-thalas">I. Il Thalas e la pirateria</h3>
 
-  <p class="dialogo">«Potete morire oppure unirvi al nostro equipaggio, ragazzi. Il tempo vola quando si beve rum.»</p>
+      <p>Non c'era futuro nel Thalas per il figlio di un pover'uomo come me. Così lasciai la mia casa e partii in cerca di fortuna sul mare. Mi imbarcai su una nave mercantile diretta nel Brehorn e, dopo sei settimane di navigazione, incrociammo i venti della pirateria.</p>
+      <p>All'orizzonte comparvero delle vele e cercammo di fuggire. Ma quando vedemmo quella bandiera nera capimmo che la fuga era finita. I pirati salirono a bordo e passarono tra noi, uno dopo l'altro.</p>
+      <p class="dialogo">«Potete morire oppure unirvi al nostro equipaggio, ragazzi. Il tempo vola quando si beve rum.»</p>
+      <p>Con una sciabola puntata alla gola, la mia scelta era fin troppo chiara.</p>
+      <p>Lasciai quella nave mercantile e diventai un bucaniere.</p>
+      <p>Per molto tempo mi raccontai che avevo scelto di vivere. Ma, a dire il vero, rimasi per la promessa di avventura, rum e oro.</p>
+      <p>Il quartiermastro mi consegnò una sciabola e una pistola e mi fece firmare gli articoli dell'equipaggio. Quando ebbi finito, il capitano mi posò una mano sulla spalla.</p>
+      <p class="dialogo">«Figliolo, noi gentiluomini di ventura viviamo in fretta e sempre in fuga. Fatti avanti e prenditi la tua parte. Il tempo vola quando si beve rum.»</p>
+      <p>Per due lunghi anni navigai con loro attraverso i mari dell'Aengard. Assaltammo navi del Regno del Nord, del Regno degli Elfi e perfino del Thalas, la terra che avevo lasciato alle spalle.</p>
+      <p>Prendemmo tutto ciò che potevamo senza restituire nulla. Era il codice dei pirati, e nessuno di noi aveva intenzione di infrangerlo.</p>
+      <p>Dietro la nostra scia, i mari dell'Aengard si tinsero più di una volta di rosso.</p>
+      <p>Naturalmente nessuna fortuna dura per sempre.</p>
+      <p>L'Ammiragliato di Naldelin inviò una flotta per darci la caccia, e un traditore a Dirhae vendette la nostra posizione.</p>
+      <p>Ci circondarono presso Egerdal.</p>
+      <p>Il capitano osservò le loro navi chiudere il cerchio e sorrise.</p>
+      <p class="dialogo">«Che vengano pure. La battaglia finirà abbastanza presto. Il tempo vola quando si beve rum.»</p>
+      <p>Issammo la bandiera rossa e preparammo tutte le baliste. Non avremmo concesso quartiere a nessuno e non ci aspettavamo che ne concedessero a noi.</p>
+      <p>La nostra prima bordata colpì nel segno, ma eravamo in inferiorità dieci contro uno.</p>
+      <p>Ci sterminarono metà dell'equipaggio e, quel giorno, la nostra vita da pirati giunse al termine.</p>
+      <p>Ci riportarono a Naldelin sotto chiave e in catene.</p>
+      <p>Ricordo ancora il cappio del boia che oscillava sul molo delle esecuzioni.</p>
+      <p>Il capitano si voltò verso di me e sorrise come aveva sempre fatto.</p>
+      <p class="dialogo">«Abbiamo avuto una splendida navigazione, figliolo. Il viaggio è finito fin troppo presto. Il tempo vola quando si beve rum.»</p>
+      <p>Se oggi sto raccontando questa storia, avrai già capito che il cappio non riuscì mai a stringersi attorno al mio collo.</p>
+      <p>Non chiedermi come sono sfuggito alla forca. Non oggi. Diciamo soltanto che qualcuno tagliò una corda, qualcun altro chiuse un occhio e io imparai che la fortuna sorride una sola volta a ogni uomo. Da allora vivo come se quella fortuna potesse finire domani.</p>
+      <p>E il tempo vola quando si beve rum</p>
 
-  <p>Con una sciabola puntata alla gola, la mia scelta era fin troppo chiara.</p>
+      <!-- BG Vecchio Pg -->
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmQ3cWpnb3BnY2w3bGpwc2hnYWllc3pxNzNiczRsYjZrM3Vqb3VvdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jVNvCkjcflPWCFgDGB/giphy.gif" alt="Jorge Bg Vecchio">
 
-  <p>Lasciai quella nave mercantile e diventai un bucaniere.</p>
+      <h3 id="capitolo-naldelin">II. Il traditore di Dirhae</h3>
 
-  <p>Per molto tempo mi raccontai che avevo scelto di vivere. Ma, a dire il vero, rimasi per la promessa di avventura, rum e oro.</p>
+      <p>Prima di lasciare Naldelin, però, avevo ancora un conto in sospeso.</p>
+      <p>Il traditore di Dirhae era ancora vivo.</p>
+      <p>Ci volle del tempo, ma alla fine lo trovai e lo catturai. Riuscii anche a riprendere La Bavastro, la nave che un tempo avevo chiamato casa. Con un equipaggio improvvisato salpammo un'ultima volta e gli infliggemmo una punizione degna di un traditore.</p>
+      <p>Cinque giri di carena.</p>
+      <p>Poi lo legai per il collo al bompresso, perché tutti potessero vedere quale sorte attende chi vende i propri compari.</p>
+      <p>Solo allora considerai il debito saldato.</p>
+      <p>Fu in seguito che incontrai una strega dei mari. Mi parlò di un tesoro nascosto, tanto antico quanto ricco, e io, da bravo pirata, fui abbastanza sciocco da crederle.</p>
+      <p>Salpai con lei.</p>
+      <p>Dell'intero viaggio non ricordo nulla.</p>
+      <p>So soltanto che, un giorno, mi risvegliai a Dalen, solo, senza memoria di ciò che era accaduto. Ovviamente giurai vendetta per il raggiro, per quanto non ebbi mai modo di farle pagare il pegno delle sue menzogne.</p>
+      <p>Fu allora che un goblin mi trovò e mi accolse nella Congrega delle Ombre.</p>
+      <p>Per anni marciai al loro fianco. Combattei le loro guerre, condivisi il loro fuoco e imparai che il valore di un compare non si misura dalla razza, ma da chi rimane al tuo fianco quando tutto va in pezzi.</p>
+      <p>Ma la fortuna, l'ho imparato molto tempo fa, presenta sempre il conto...</p>
+      <p>Una notte trovai una gemma antica. Bastò sfiorarla perché una maledizione si impadronisse di me. Divenni un mannaro e ogni luna piena era una battaglia contro me stesso.</p>
+      <p>La speranza mi condusse fino a un antico tempio nelle terre del Namsarek. Si diceva custodisse una cura, e la leggenda non mentiva... almeno non del tutto.</p>
+      <p>La bestia scomparve.</p>
+      <p>Ma quando riaprii gli occhi... ero diventato un goblin.</p>
+      <p>Con Zaran e gli altri della Congrega partecipai all'invasione dei nani. Ricordo ancora il giorno in cui il re Kibil cadde folgorato per mano del Prescelto.</p>
+      <p>Mentre tutti guardavano il re morire, io rimasi fedele alle mie vecchie abitudini.</p>
+      <p>Rubai la corona.<br>E anche l'ascia regale.</p>
+      <p>Dopo quella guerra lasciai ancora una volta l'Aengard. Viaggiai per anni, attraversando mari e terre di cui ormai ricordo appena il nome.</p>
+      <p>Fu durante quel lungo pellegrinaggio che una fattucchiera spezzò definitivamente la magia che gravava su di me.</p>
+      <p>Così tornai a essere un uomo.</p>
+      <p>Ed eccomi qui.</p>
+      <p>Con più cicatrici che ricordi, ma ancora abbastanza rum in corpo per raccontare la mia storia.</p>
+      <p>Perché il tempo vola quando si beve rum.</p>
+    </section>
 
-  <p>Il quartiermastro mi consegnò una sciabola e una pistola e mi fece firmare gli articoli dell'equipaggio. Quando ebbi finito, il capitano mi posò una mano sulla spalla.</p>
-
-  <p class="dialogo">«Figliolo, noi gentiluomini di ventura viviamo in fretta e sempre in fuga. Fatti avanti e prenditi la tua parte. Il tempo vola quando si beve rum.»</p>
-
-  <p>Per due lunghi anni navigai con loro attraverso i mari dell'Aengard. Assaltammo navi del Regno del Nord, del Regno degli Elfi e perfino del Thalas, la terra che avevo lasciato alle spalle.</p>
-
-  <p>Prendemmo tutto ciò che potevamo senza restituire nulla. Era il codice dei pirati, e nessuno di noi aveva intenzione di infrangerlo.</p>
-
-  <p>Dietro la nostra scia, i mari dell'Aengard si tinsero più di una volta di rosso.</p>
-
-  <p>Naturalmente nessuna fortuna dura per sempre.</p>
-
-  <p>L'Ammiragliato di Naldelin inviò una flotta per darci la caccia, e un traditore a Dirhae vendette la nostra posizione.</p>
-
-  <p>Ci circondarono presso Egerdal.</p>
-
-  <p>Il capitano osservò le loro navi chiudere il cerchio e sorrise.</p>
-
-  <p class="dialogo">«Che vengano pure. La battaglia finirà abbastanza presto. Il tempo vola quando si beve rum.»</p>
-
-  <p>Issammo la bandiera rossa e preparammo tutte le baliste. Non avremmo concesso quartiere a nessuno e non ci aspettavamo che ne concedessero a noi.</p>
-
-  <p>La nostra prima bordata colpì nel segno, ma eravamo in inferiorità dieci contro uno.</p>
-
-  <p>Ci sterminarono metà dell'equipaggio e, quel giorno, la nostra vita da pirati giunse al termine.</p>
-
-  <p>Ci riportarono a Naldelin sotto chiave e in catene.</p>
-
-  <p>Ricordo ancora il cappio del boia che oscillava sul molo delle esecuzioni.</p>
-
-  <p>Il capitano si voltò verso di me e sorrise come aveva sempre fatto.</p>
-
-  <p class="dialogo">«Abbiamo avuto una splendida navigazione, figliolo. Il viaggio è finito fin troppo presto. Il tempo vola quando si beve rum.»</p>
-
-  <p>Se oggi sto raccontando questa storia, avrai già capito che il cappio non riuscì mai a stringersi attorno al mio collo.</p>
-
-  <p>Non chiedermi come sono sfuggito alla forca. Non oggi. Diciamo soltanto che qualcuno tagliò una corda, qualcun altro chiuse un occhio e io imparai che la fortuna sorride una sola volta a ogni uomo. Da allora vivo come se quella fortuna potesse finire domani.</p>
-
-  <p>E il tempo vola quando si beve rum</p>
- </section>
-
-   <!-- BG Vecchio Pg -->
-
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmQ3cWpnb3BnY2w3bGpwc2hnYWllc3pxNzNiczRsYjZrM3Vqb3VvdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jVNvCkjcflPWCFgDGB/giphy.gif" alt="Jorge Bg Vecchio">
-
- <section class="storia">
-    <p>Prima di lasciare Naldelin, però, avevo ancora un conto in sospeso.</p>
-
-  <p>Il traditore di Dirhae era ancora vivo.</p>
-
-  <p>Ci volle del tempo, ma alla fine lo trovai e lo catturai. Riuscii anche a riprendere La Bavastro, la nave che un tempo avevo chiamato casa. Con un equipaggio improvvisato salpammo un'ultima volta e gli infliggemmo una punizione degna di un traditore.</p>
-
-  <p>Cinque giri di carena.</p>
-
-  <p>Poi lo legai per il collo al bompresso, perché tutti potessero vedere quale sorte attende chi vende i propri compari.</p>
-
-  <p>Solo allora considerai il debito saldato.</p>
-
-  <p>Fu in seguito che incontrai una strega dei mari. Mi parlò di un tesoro nascosto, tanto antico quanto ricco, e io, da bravo pirata, fui abbastanza sciocco da crederle.</p>
-
-  <p>Salpai con lei.</p>
-
-  <p>Dell'intero viaggio non ricordo nulla.</p>
-
-  <p>So soltanto che, un giorno, mi risvegliai a Dalen, solo, senza memoria di ciò che era accaduto. Ovviamente giurai vendetta per il raggiro, per quanto non ebbi mai modo di farle pagare il pegno delle sue menzogne.</p>
-
-  <p>Fu allora che un goblin mi trovò e mi accolse nella Congrega delle Ombre.</p>
-
-  <p>Per anni marciai al loro fianco. Combattei le loro guerre, condivisi il loro fuoco e imparai che il valore di un compare non si misura dalla razza, ma da chi rimane al tuo fianco quando tutto va in pezzi.</p>
-
-  <p>Ma la fortuna, l'ho imparato molto tempo fa, presenta sempre il conto...</p>
-
-  <p>Una notte trovai una gemma antica. Bastò sfiorarla perché una maledizione si impadronisse di me. Divenni un mannaro e ogni luna piena era una battaglia contro me stesso.</p>
-
-  <p>La speranza mi condusse fino a un antico tempio nelle terre del Namsarek. Si diceva custodisse una cura, e la leggenda non mentiva... almeno non del tutto.</p>
-
-  <p>La bestia scomparve.</p>
-
-  <p>Ma quando riaprii gli occhi... ero diventato un goblin.</p>
-
-  <p>Con Zaran e gli altri della Congrega partecipai all'invasione dei nani. Ricordo ancora il giorno in cui il re Kibil cadde folgorato per mano del Prescelto.</p>
-
-  <p>Mentre tutti guardavano il re morire, io rimasi fedele alle mie vecchie abitudini.</p>
-
-  <p>Rubai la corona.<br>
-  E anche l'ascia regale.</p>
-
-  <p>Dopo quella guerra lasciai ancora una volta l'Aengard. Viaggiai per anni, attraversando mari e terre di cui ormai ricordo appena il nome.</p>
-
-  <p>Fu durante quel lungo pellegrinaggio che una fattucchiera spezzò definitivamente la magia che gravava su di me.</p>
-
-  <p>Così tornai a essere un uomo.</p>
-
-  <p>Ed eccomi qui.</p>
-
-  <p>Con più cicatrici che ricordi, ma ancora abbastanza rum in corpo per raccontare la mia storia.</p>
-
-  <p>Perché il tempo vola quando si beve rum.</p>
-</section>
-</details> 
+  </details>
 </div>
+
+</body>
+</html>
 
